@@ -1,0 +1,176 @@
+/* ===== Common Body Style ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* ===== Headings ===== */
+h1 {
+    color: #003366;
+    margin-top: 30px;
+}
+
+h2 {
+    color: #003366;
+}
+
+/* ===== Login / Forgot Box ===== */
+.login-box {
+    background-color: white;
+    width: 320px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== Input Fields ===== */
+input, select {
+    width: 95%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* ===== Buttons ===== */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #0055aa;
+}
+
+/* ===== Error Message ===== */
+#error {
+    color: red;
+    margin-top: 10px;
+}
+
+/* ===== Links ===== */
+a {
+    color: #003366;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Dashboard List ===== */
+ul {
+    list-style-type: none;
+    padding: 0;
+    width: 300px;
+    margin: 30px auto;
+}
+
+ul li {
+    background-color: #003366;
+    color: white;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+/* ===== Logout Link ===== */
+.logout {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 500px) {
+    .login-box {
+        width: 90%;
+    }
+
+    ul {
+        width: 90%;
+    }
+}
+/* ===== Logout Button Fix ===== */
+.logout-btn {
+    width: 200px;          
+    padding: 10px;
+    margin: 30px auto;
+    display: block;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background-color: #0055aa;
+}
+.dash-btn {
+    width: 300px;
+    padding: 14px;
+    margin: 15px auto;
+    display: block;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.dash-btn:hover {
+    background-color: #0055aa;
+}
+
+#studentList {
+    width: 300px;
+    margin: 15px auto;
+    padding: 0;
+}
+
+#studentList li {
+    background-color: #003366;
+    color: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    text-align: left;
+}
+#studentSection {
+    width: 350px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+#studentSection h2 {
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+#studentList {
+    padding: 0;
+}
+
+#studentList li {
+    background-color: #003366;
+    color: white;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    text-align: left;
+}
